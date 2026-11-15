@@ -42,7 +42,7 @@
     <g transform="translate(200, 62)">
       <circle cx="12" cy="12" r="12" fill="#a371f7" fill-opacity="0.15" />
       <path fill="#bc8cff" transform="translate(4, 4) scale(0.9)" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a2.25 2.25 0 100 4.5 2.25 2.25 0 000-4.5zm-1.25 7.5A2.25 2.25 0 103.75 14.5a2.25 2.25 0 00-1.25-4.5z"/>
-      <text x="32" y="12" class="value">49</text>
+      <text x="32" y="12" class="value">51</text>
       <text x="32" y="27" class="label">Pull Requests</text>
     </g>
   </g>
